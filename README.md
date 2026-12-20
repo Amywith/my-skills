@@ -12,6 +12,30 @@
 
 > 用 `$video-swap-15s` 把 [视频1] 中的主角换成 [图1] 的人物，保留原片的微表情，服装换成无标识款。
 
+### [人物替换创意](https://github.com/Amywith/swap-video-ideas) · [下载 ZIP](https://github.com/Amywith/swap-video-ideas/archive/refs/heads/main.zip)
+
+把一个地点或一句话变成适合换人的短故事。先让观众形成预期，再用主角的动作改变结局。
+
+> 用 `$swap-video-ideas` 以雨天公交站为场景，给我 5 个静音也能看懂的点子，每条 15 秒以内，选出最值得拍的一条。
+
+### [人物替换提示词](https://github.com/Amywith/swap-video-prompts) · [下载 ZIP](https://github.com/Amywith/swap-video-prompts/archive/refs/heads/main.zip)
+
+把选好的故事写成 Seedance 2.0 Mini 参考片提示词，或根据视频和照片写换人提示词。
+
+> 用 `$swap-video-prompts` 第二阶段，把 [视频1] 里的司机换成 [图1] 中的人，穿 [图2] 的外套，保留抬车时的手部接触和镜头节奏。
+
+### [萌宠创意](https://github.com/Amywith/pet-ideas-15s) · [下载 ZIP](https://github.com/Amywith/pet-ideas-15s/archive/refs/heads/main.zip)
+
+为单只萌宠设计 15 秒以内的无对白故事。让场景和道具制造惊喜，即使宠物安静不动也有看点。
+
+> 用 `$pet-ideas-15s` 一只橘猫趴在窗边，围绕局部天气设计 3 条不同的创意，给最合适的一条写分镜。
+
+### [萌宠视频制作](https://github.com/Amywith/pet-video-15s) · [下载 ZIP](https://github.com/Amywith/pet-video-15s/archive/refs/heads/main.zip)
+
+把已选点子做成 15 秒以内的竖屏 MP4，支持定格画面、环境拟音和成片检查。
+
+> 用 `$pet-video-15s` 做一条 6 秒竖屏样片。猫坐在厨房里，冰箱一开就下雪，关门后只剩猫头顶一小堆雪。不要对白。
+
 ## 素材整理
 
 ### [抖音下载](https://github.com/Amywith/douyin-download) · [技能说明](https://github.com/Amywith/douyin-download/blob/main/SKILL.md) · [下载 ZIP](https://github.com/Amywith/douyin-download/archive/refs/heads/main.zip)
